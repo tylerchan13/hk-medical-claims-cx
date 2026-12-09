@@ -1,0 +1,13 @@
+case_id,stage,cause,outcome
+2024-01,Decision and review,Benefit calculation,Insurer position upheld
+2024-04,Assessment and updates,Medical necessity,Insurer position upheld
+2024-07,Coverage understanding,Disclosure and history,Additional payment directed
+2024-09,Assessment and updates,Treatment exclusion,Additional payment directed
+2024-14,Decision and review,Benefit calculation,Insurer position upheld
+2024-16,Assessment and updates,Treatment exclusion,Insurer revised decision
+2025-01,Assessment and updates,Medical necessity,Additional payment directed
+2025-02,Assessment and updates,Medical necessity,Insurer position upheld
+2025-10,Assessment and updates,Disclosure and history,Additional payment directed
+2025-11,Decision and review,Treatment exclusion,Insurer position upheld
+2025-12,Decision and review,Treatment exclusion,Additional payment directed
+2025-15,Decision and review,Benefit calculation,Insurer position upheld
