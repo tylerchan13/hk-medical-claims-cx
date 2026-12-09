@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hk-medical-claims-cx"
+version = "1.0.0"
+description = "A source-linked case study and reporting pipeline for Hong Kong medical claims"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["XlsxWriter>=3.2,<4", "python-pptx>=1.0.2,<2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9", "openpyxl>=3.1,<4"]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
