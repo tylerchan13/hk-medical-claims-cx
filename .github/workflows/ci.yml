@@ -1,0 +1,20 @@
+name: Validate reports
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install '.[test]'
+      - run: python -m pytest -q
+      - run: |
+          python -m src.run_pipeline --reports-dir "${RUNNER_TEMP}/claims-reports" --processed-dir "${RUNNER_TEMP}/claims-processed"
+          diff -u data/processed/metrics.json "${RUNNER_TEMP}/claims-processed/metrics.json"
+          diff -u data/processed/coded_cases.csv "${RUNNER_TEMP}/claims-processed/coded_cases.csv"
