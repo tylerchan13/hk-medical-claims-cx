@@ -1,0 +1,107 @@
+{
+  "case_count": 12,
+  "publications": {
+    "2024": 6,
+    "2025": 6
+  },
+  "stages": {
+    "Coverage understanding": 1,
+    "Claim submission": 0,
+    "Document follow-up": 0,
+    "Assessment and updates": 6,
+    "Decision and review": 5
+  },
+  "causes": {
+    "Benefit calculation": 3,
+    "Disclosure and history": 2,
+    "Medical necessity": 3,
+    "Treatment exclusion": 4
+  },
+  "outcomes": {
+    "Insurer position upheld": 6,
+    "Additional payment directed": 5,
+    "Insurer revised decision": 1
+  },
+  "stage_by_cause": {
+    "Coverage understanding": {
+      "Benefit calculation": 0,
+      "Disclosure and history": 1,
+      "Medical necessity": 0,
+      "Treatment exclusion": 0
+    },
+    "Claim submission": {
+      "Benefit calculation": 0,
+      "Disclosure and history": 0,
+      "Medical necessity": 0,
+      "Treatment exclusion": 0
+    },
+    "Document follow-up": {
+      "Benefit calculation": 0,
+      "Disclosure and history": 0,
+      "Medical necessity": 0,
+      "Treatment exclusion": 0
+    },
+    "Assessment and updates": {
+      "Benefit calculation": 0,
+      "Disclosure and history": 1,
+      "Medical necessity": 3,
+      "Treatment exclusion": 2
+    },
+    "Decision and review": {
+      "Benefit calculation": 3,
+      "Disclosure and history": 0,
+      "Medical necessity": 0,
+      "Treatment exclusion": 2
+    }
+  },
+  "official": {
+    "2024": {
+      "IA claims share published pct": 24,
+      "IA complaints received": 978,
+      "ICB claim complaints closed": 356,
+      "ICB medical claim complaints closed": 164
+    },
+    "2025": {
+      "IA claims share published pct": 23,
+      "IA complaints received": 1173,
+      "ICB claim complaints closed": 447
+    }
+  },
+  "checks": [
+    {
+      "check": "Unique case IDs",
+      "observed": 12,
+      "expected": 12
+    },
+    {
+      "check": "Stage totals",
+      "observed": 12,
+      "expected": 12
+    },
+    {
+      "check": "Cause totals",
+      "observed": 12,
+      "expected": 12
+    },
+    {
+      "check": "Outcome totals",
+      "observed": 12,
+      "expected": 12
+    },
+    {
+      "check": "Journey matrix cells",
+      "observed": 12,
+      "expected": 12
+    },
+    {
+      "check": "Publication year totals",
+      "observed": 12,
+      "expected": 12
+    },
+    {
+      "check": "Case source links",
+      "observed": 12,
+      "expected": 12
+    }
+  ]
+}
